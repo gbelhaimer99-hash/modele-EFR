@@ -1,0 +1,23 @@
+{
+  "name": "collecte-exposition-iiv",
+  "version": "1.0.0",
+  "description": "Collecte passive et non intrusive de l'exposition et de la fragilité cyber des secteurs d'importance vitale au Maroc (article RMT).",
+  "main": "src/index.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "collect": "node src/index.js collect",
+    "score": "node src/index.js score",
+    "deps": "node src/index.js deps",
+    "compare": "node src/index.js compare",
+    "aggregate": "node src/index.js aggregate",
+    "disclosure": "node src/index.js disclosure",
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "csv-stringify": "^6.5.2"
+  }
+}

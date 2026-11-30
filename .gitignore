@@ -1,0 +1,12 @@
+# Dépendances
+node_modules/
+
+# Données et résultats : jamais publiés (détails par entité, notes des juges, verdicts sur les sosies)
+data/
+results/
+essai/
+*.zip
+
+# Secrets
+.env
+parametres.txt

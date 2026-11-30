@@ -1,0 +1,4 @@
+ID,Groupe,Secteur,Sous-secteur,Entité,Statut,Régulateur additionnel,C1 Non-substituabilité,C2 Population,C3 Poids systémique,C4 Interdépendance,C5 Données sensibles,C6 Régulation sectorielle,Score total,Décision,Motif d'exclusion,Domaine principal
+X001,A,Énergie,Électricité,Organisation fictive A,Public,Régulateur fictif,3,3,2,3,1,2,14,Inclus,,example.com
+X002,B,Santé,Hôpitaux,Organisation fictive B,Privé,—,2,2,1,2,3,1,11,Inclus,,example.org
+X003,C,Commerce,Distribution,Organisation témoin C,Privé,—,1,1,1,1,1,0,5,Témoin,,example.net
