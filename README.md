@@ -2,7 +2,7 @@
 
 Code source de l'article :
 
-> Belhaimer, G. (2026). *Radiographie passive des cyberrisques dans les secteurs d'importance vitale au Maroc : le modèle EFR à trois indices*. Soumis à la Revue Méditerranéenne des Télécommunications (RMT), numéro spécial « Transition numérique ».
+> Belhaimer, G., Yalid, A., & Ibn Batouta, Z. (2026). *Radiographie passive des cyberrisques dans les secteurs d'importance vitale au Maroc : le modèle EFR à trois indices*. Soumis à la Revue Méditerranéenne des Télécommunications (RMT), numéro spécial « Transition numérique ».
 
 L'outil mesure, **de l'extérieur et sans intrusion**, ce qu'une organisation expose publiquement sur Internet. Il note six dimensions observables :
 
